@@ -8,7 +8,7 @@ x-hardening: &hardening
 services:
   postgres:
     <<: *hardening
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     user: "70:70"
     read_only: true
     tmpfs: [/var/run/postgresql, /tmp]
